@@ -66,6 +66,12 @@ Inside any Git repository, ask your AI assistant:
 /git-whatif --surprise-me
 ```
 
+```text
+/git-whatif --mode=rfc What if we split core into a plugin architecture?
+```
+
+**RFC Mode (`--mode=rfc`):** writes the report as a welcoming, open-minded maintainer RFC (with *Open Questions* and *Drawbacks*) and ends with a **Good First Milestones** PR claim list that slices a big refactor into small, claimable steps for community contributors.
+
 The agent will automatically run `scripts/scan_decisions.py`, locate your **Anchor Commit**, inspect relevant source files (read-only), render dual-timeline Mermaid diagrams, and output a structured `WHATIF_REPORT.md`.
 
 ---
