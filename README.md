@@ -1,5 +1,7 @@
 # git-whatif
 
+English | [简体中文](README.zh.md)
+
 **The Counterfactual Architecture Simulator for AI Coding Agents.**
 
 > *Every `git commit` collapses a quantum superposition of architectures into one timeline. `git-whatif` peeks into the branch you never merged.*
@@ -120,19 +122,6 @@ git-whatif/
 ├── README.md                 # You are here
 ├── LICENSE                   # MIT License
 └── .gitignore
-```
-
----
-
-## 中文简介
-
-**`git-whatif`** 是一个专为 Claude Code、Cursor、Codex 等 AI 编程助手打造的标准化 **Agent Skill（代码库平行宇宙推演器）**。
-
-它不会输出空洞的架构八股文，而是通过只读扫描你的 Git 提交历史、依赖清单和核心代码，定位真实的 **Anchor Commit（分叉锚点）**，针对你的假设性问题（例如“如果当初用单体架构代替微服务？”、“如果 3 个月前选了 PostgreSQL 而不是 MongoDB？”），从 **代码复杂度、开发速度、性能瓶颈、技术债/维护成本、团队认知负担** 五个维度给出硬核对比与伪代码 Diff 报告。
-
-**一行安装（Claude Code）：**
-```bash
-git clone https://github.com/your-org/git-whatif.git ~/.claude/skills/git-whatif
 ```
 
 ---
